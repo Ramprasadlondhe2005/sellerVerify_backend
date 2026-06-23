@@ -1,0 +1,21 @@
+{
+  "legitimate_companies": [
+    {"name": "Reliance Retail Limited", "cin": "U51909MH1999PLC120563", "gst": "27AAACR5055K1ZG", "status": "ACTIVE"},
+    {"name": "Tata Sons Private Limited", "cin": "U99999MH1917PTC000478", "gst": "27AAACT2727Q1ZW", "status": "ACTIVE"},
+    {"name": "Flipkart Internet Private Limited", "cin": "U51109KA2012PTC066107", "gst": "29AABCF8078M1ZT", "status": "ACTIVE"},
+    {"name": "Nykaa Fashion Private Limited", "cin": "U52100MH2012PTC234963", "gst": "27AABCN5190K1ZJ", "status": "ACTIVE"},
+    {"name": "Boat Lifestyle", "cin": "U32109DL2014PTC271987", "gst": "07AABCI8418E1ZS", "status": "ACTIVE"}
+  ],
+  "blacklisted_sellers": [
+    {"name": "Quick Cash Sellers", "reason": "Multiple fraud reports"},
+    {"name": "FastMoney Traders", "reason": "Return fraud"},
+    {"name": "EasyProfit Store", "reason": "Counterfeit products"}
+  ],
+  "high_risk_pincodes": [
+    "110001", "400001", "500001", "600001", "700001"
+  ],
+  "fraud_keywords": [
+    "quick money", "guaranteed profit", "no returns", "cash only",
+    "whatsapp order", "direct payment", "upi only", "advance payment required"
+  ]
+}
